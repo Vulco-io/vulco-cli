@@ -1,0 +1,13 @@
+{
+  "name": "vulco",
+  "version": "1.0.0",
+  "description": "Check a website for post-quantum encryption and certificate trouble, from the command line",
+  "type": "module",
+  "bin": { "vulco": "vulco.mjs" },
+  "files": ["vulco.mjs"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "homepage": "https://vulco.io/?ref=cli",
+  "repository": { "type": "git", "url": "git+https://github.com/Vulco-io/vulco-cli.git" }
+}
